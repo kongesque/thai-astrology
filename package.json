@@ -81,7 +81,23 @@
     "horakhun",
     "ai-tools",
     "json-schema",
-    "cli"
+    "cli",
+    "suriyayat",
+    "thai-zodiac",
+    "thai-calendar",
+    "rasi-chart",
+    "planetary-positions",
+    "navamsa",
+    "drekkana",
+    "nakshatra",
+    "ดวงไทย",
+    "ดวงกำเนิด",
+    "ดาวจร",
+    "ราศีจักร",
+    "ปฏิทินจันทรคติไทย",
+    "ทักษา",
+    "นวางค์จักร",
+    "ตรียางค์จักร"
   ],
   "devDependencies": {
     "typescript": "^5.4.0"
