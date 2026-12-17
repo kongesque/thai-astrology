@@ -72,7 +72,16 @@
     "thai-lunar-calendar",
     "taksa",
     "javascript",
-    "typescript"
+    "typescript",
+    "calendar",
+    "จันทรคติ",
+    "วันพระ",
+    "โหราศาสตร์",
+    "สมผุสดาว",
+    "horakhun",
+    "ai-tools",
+    "json-schema",
+    "cli"
   ],
   "devDependencies": {
     "typescript": "^5.4.0"
